@@ -1,0 +1,46 @@
+# Environment
+.env
+.env.example
+*.env
+
+# Python
+__pycache__/
+*.py[cod]
+*.pyo
+*.pyd
+.Python
+*.egg-info/
+dist/
+build/
+.eggs/
+
+# Virtual environments
+venv/
+rag_agent_venv/
+.venv/
+env/
+
+# Vector store (large binary files — rebuild with `python main.py ingest`)
+chroma_db/
+chroma/
+
+# HuggingFace model cache
+.cache/
+
+# Test / coverage
+.pytest_cache/
+.coverage
+htmlcov/
+
+# IDE
+.vscode/
+.idea/
+*.swp
+*.swo
+
+# macOS
+.DS_Store
+
+# Logs and debug dumps
+*.log
+agent_response_dump.json
